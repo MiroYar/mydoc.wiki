@@ -4,7 +4,7 @@
 
 `IP` -> `Pool`
 
-![Pool](./img/pool.png)
+![Pool](https://github.com/MiroYar/mydoc/img/pool.png)
 
 ## 2. Настройки профиля
 
