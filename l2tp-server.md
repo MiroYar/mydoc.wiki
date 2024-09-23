@@ -5,6 +5,7 @@
 `IP` -> `Pool`
 
 ![Pool](https://github.com/MiroYar/mydoc/blob/main/docs/microtic/img/pool.png)
+[[https://github.com/MiroYar/mydoc/blob/main/docs/microtic/img/pool.png|alt=Pool]]
 
 ## 2. Настройки профиля
 
